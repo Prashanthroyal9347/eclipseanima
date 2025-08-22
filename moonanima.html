@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sky{
+           position: relative;
+           height: 200px;
+           width: 200px;
+        }
+        .moon{
+            width: 200px;
+            height: 200px;
+            background: white;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            box-shadow: white;
+             
+        }
+        .shadow{
+            width: 200px;
+            height: 200px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            top: o;
+            
+            left: -220px; 
+            animation: moon 8s infinite alternate ease-in;
+             
+
+           }
+        @keyframes moon {
+            0%{
+                transform: translateX(0);
+             }
+            25%{
+                transform: translateX(220px);
+             }
+            50%{
+                transform: translateX(440px);
+             }
+            75%{
+                transform: translateX(220);
+             }
+            100%{
+               transform: translate(0);
+             }
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="sky">
+        <div class="moon"></div>
+        <div class="shadow"></div>
+    </div>
+    
+</body>
+</html>
